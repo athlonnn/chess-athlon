@@ -19,27 +19,27 @@ Screenshots
 
 Lobby
 
-"Chess Athlon Lobby" (screenshots/Lobby.jpg)
+![Chess Athlon Lobby](screenshots/Lobby.jpg)
 
 Play Menu
 
-"Chess Athlon Play Menu" (screenshots/Play%20menu.jpg)
+![Chess Athlon Play Menu](screenshots/Play%20menu.jpg)
 
 Gameplay
 
-"Chess Athlon Gameplay" (screenshots/Gameplay.jpg)
+![Chess Athlon Gameplay](screenshots/Gameplay.jpg)
 
 Gameplay — Manual Arrows
 
-"Chess Athlon Manual Arrows" (screenshots/Gameplay%20manual%20arrow.jpg)
+![Chess Athlon Manual Arrows](screenshots/Gameplay%20manual%20arrow.jpg)
 
 Game Analysis
 
-"Chess Athlon Analysis" (screenshots/Analysis.jpg)
+![Chess Athlon Analysis](screenshots/Analysis.jpg)
 
 Statistics
 
-"Chess Athlon Statistics" (screenshots/ELO%20Stats.jpg)
+![Chess Athlon Statistics](screenshots/ELO%20Stats.jpg)
 
 Download
 
