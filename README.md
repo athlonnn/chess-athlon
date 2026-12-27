@@ -16,7 +16,21 @@ Features
 
 Screenshots
 
-Screenshots will be added soon.
+Lobby
+
+"Chess Athlon Lobby" (screenshots/Lobby.png)
+
+Gameplay
+
+"Chess Athlon Gameplay" (screenshots/Gameplay.png)
+
+Game Analysis
+
+"Chess Athlon Analysis" (screenshots/Analysis.png)
+
+Statistics
+
+"Chess Athlon Statistics" (screenshots/ELO Stats.png)
 
 Download
 
