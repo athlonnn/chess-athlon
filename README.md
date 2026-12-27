@@ -22,15 +22,15 @@ Lobby
 
 Gameplay
 
-"Chess Athlon Gameplay" (screenshots/Gameplay.png)
+"Chess Athlon Gameplay" (screenshots/Gameplay.jpg)
 
 Game Analysis
 
-"Chess Athlon Analysis" (screenshots/Analysis.png)
+"Chess Athlon Analysis" (screenshots/Analysis.jpg)
 
 Statistics
 
-"Chess Athlon Statistics" (screenshots/ELO Stats.png)
+"Chess Athlon Statistics" (screenshots/ELO Stats.jpg)
 
 Download
 
