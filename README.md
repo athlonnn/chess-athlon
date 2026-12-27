@@ -14,15 +14,24 @@ Features
 - Lightweight application.
 - Designed for offline use.
 
+
 Screenshots
 
 Lobby
 
-"Chess Athlon Lobby" (screenshots/Lobby.png)
+"Chess Athlon Lobby" (screenshots/Lobby.jpg)
+
+Play Menu
+
+"Chess Athlon Play Menu" (screenshots/Play%20menu.jpg)
 
 Gameplay
 
 "Chess Athlon Gameplay" (screenshots/Gameplay.jpg)
+
+Gameplay — Manual Arrows
+
+"Chess Athlon Manual Arrows" (screenshots/Gameplay%20manual%20arrow.jpg)
 
 Game Analysis
 
@@ -30,7 +39,7 @@ Game Analysis
 
 Statistics
 
-"Chess Athlon Statistics" (screenshots/ELO Stats.jpg)
+"Chess Athlon Statistics" (screenshots/ELO%20Stats.jpg)
 
 Download
 
