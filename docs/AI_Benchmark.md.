@@ -1,0 +1,70 @@
+Chess Athlon — 150ms AI Benchmark
+
+Test Overview
+
+This benchmark evaluates Chess Athlon's playing performance against Stockfish 19 ASM.js under a very short thinking-time limit.
+
+The purpose is to observe how both engines make decisions in fast chess conditions, rather than to establish an official Elo rating.
+
+Configuration
+
+Parameter| Chess Athlon| Stockfish 19
+Search configuration| Depth 6| Skill Level 5
+Maximum move time| 150 ms| 150 ms
+Search depth| 6 plies| Not fixed
+Engine| Chess Athlon AI| Stockfish 19 ASM.js
+
+Stockfish uses the UCI option:
+
+"setoption name Skill Level value 5"
+
+Important: Skill Level 5 is not equivalent to Depth 5. The two engines use different search configurations, so this is a practical performance comparison, not a perfectly controlled engine-strength comparison.
+
+Results — 20 Games
+
+Result| Games
+Chess Athlon wins| 2
+Draws| 2
+Stockfish wins| 16
+Total| 20
+
+Match Score
+
+Engine| Points| Score
+Chess Athlon| 3/20| 15%
+Stockfish 19| 17/20| 85%
+
+A win awards 1 point, a draw 0.5 points, and a loss 0 points.
+
+Preliminary Observations
+
+- Chess Athlon managed to win with both White and Black.
+- Stockfish demonstrated a significant advantage in overall consistency.
+- King safety and tactical awareness are important areas for further investigation.
+- Long games also provide opportunities to evaluate endgame handling.
+- The short time limit makes move selection and search efficiency particularly important.
+
+Conclusion
+
+In this 20-game experiment, Stockfish 19 achieved 17 points against Chess Athlon's 3 points.
+
+Chess Athlon demonstrated that it can still find winning opportunities under a 150ms move-time limit, but the results indicate that its current configuration has considerable room for improvement.
+
+This benchmark is a preliminary observation of fast-play performance. It should not be interpreted as an official Elo measurement or a definitive comparison of the engines' maximum playing strength.
+
+Future Testing
+
+The next testing phase should:
+
+1. Expand the benchmark to 50 or more games.
+2. Maintain alternating colors.
+3. Keep the 150ms time limit.
+4. Preserve the current configuration as a baseline.
+5. Review decisive games to identify tactical and positional weaknesses.
+6. Compare future AI improvements against this baseline.
+
+Benchmark status: 20 games completed.
+
+Configuration: Chess Athlon Depth 6 vs Stockfish 19 Skill Level 5.
+
+Time control: 150ms per move.
